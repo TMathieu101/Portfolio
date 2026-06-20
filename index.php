@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio - Développeur Data Analyst</title>
+  <title>Portfolio - Toni Mathieu</title>
   <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="fontawesome/css/all.min.css">
   <link rel="stylesheet" href="inc/style.css">
@@ -18,7 +18,7 @@
       </button>
       <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
         <ul class="navbar-nav gap-2">
-          <li class="nav-item"><a class="nav-link active" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
           <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
@@ -31,9 +31,9 @@
   <main class="container py-5" style="padding-top: 6rem;">
     <section id="home" class="hero">
       <div class="hero-card text-white">
-        <span class="badge badge-soft mb-3">Étudiant & Data Analyst</span>
-        <h1 class="hero-title">Développeur full-stack avec une approche analytique.</h1>
-        <p class="hero-subtitle">Je conçois des expériences web modernes et des pipelines de données robustes pour transformer les idées en décisions actionnables.</p>
+        <span class="badge badge-soft mb-3">Étudiant & Computer Science</span>
+        <h1 class="hero-title">Développeur logiciel / full-stack</h1>
+        <p class="hero-subtitle">Je conçois des expériences web modernes pour transformer les idées en décisions actionnables.</p>
         <div class="d-flex flex-wrap align-items-center gap-3">
           <a class="btn btn-outline-light btn-lg" href="#projects">Voir mes projets</a>
           <a class="btn btn-outline-secondary btn-lg" href="#contact">Me contacter</a>
@@ -46,7 +46,7 @@
         <div class="col-lg-7">
           <h2 class="section-title">À propos de moi</h2>
           <p class="section-text">Je suis étudiant en informatique passionné par le développement web, l'analyse de données et la visualisation. J'aime créer des interfaces claires et des solutions de données qui parlent aux équipes produit et aux décideurs.</p>
-          <p class="section-text">Mes projets allient code propre, pipelines automatisés et tableaux de bord puissants. Je travaille avec Python, JavaScript, SQL et des frameworks modernes pour faire vivre les données et rendre les interfaces intuitives.</p>
+          <p class="section-text">Je travaille avec JavaScript, MySQL et des frameworks modernes pour faire vivre les données et rendre les interfaces intuitives.</p>
         </div>
         <div class="col-lg-5">
           <div class="contact-card">
@@ -68,22 +68,19 @@
       </div>
       <div class="row gy-3 text-center">
         <div class="col-md-4">
-          <div class="skill-badge">Python / Pandas / NumPy</div>
+          <div class="skill-badge">Java / JSP</div>
         </div>
         <div class="col-md-4">
-          <div class="skill-badge">SQL / PostgreSQL / ETL</div>
+          <div class="skill-badge">MySQL / PHP</div>
         </div>
         <div class="col-md-4">
-          <div class="skill-badge">JavaScript / React / HTML & CSS</div>
+          <div class="skill-badge">HTML5 & CSS3</div>
         </div>
         <div class="col-md-4">
           <div class="skill-badge">Bootstrap / Responsive design</div>
         </div>
         <div class="col-md-4">
-          <div class="skill-badge">Data Viz / Power BI / Tableau</div>
-        </div>
-        <div class="col-md-4">
-          <div class="skill-badge">Git / CI-CD / collaboration</div>
+          <div class="skill-badge">Git / GitHub / GitLab / collaboration</div>
         </div>
       </div>
     </section>
@@ -93,22 +90,6 @@
         <h2>Projets récents</h2>
       </div>
       <div class="row g-4">
-        <div class="col-md-4">
-          <article class="project-card h-100">
-            <span class="badge badge-soft mb-3">Web App</span>
-            <h3>Dashboard analytique</h3>
-            <p class="section-text">Tableau de bord interactif pour visualiser les indicateurs de performance et explorer les tendances business en temps réel.</p>
-            <p class="mb-0"><strong>Technologies :</strong> React, D3.js, API REST</p>
-          </article>
-        </div>
-        <div class="col-md-4">
-          <article class="project-card h-100">
-            <span class="badge badge-soft mb-3">Pipeline de données</span>
-            <h3>Automatisation ETL</h3>
-            <p class="section-text">Pipeline de collecte, transformation et chargement de données, avec validation des résultats et reporting automatique.</p>
-            <p class="mb-0"><strong>Technologies :</strong> Python, SQL, Airflow</p>
-          </article>
-        </div>
         <div class="col-md-4">
           <article class="project-card h-100">
             <span class="badge badge-soft mb-3">Portfolio</span>
@@ -126,17 +107,19 @@
           <h2 class="section-title">Contact</h2>
           <p class="section-text">Je suis disponible pour des projets en développement web, des missions de data analyse ou des collaborations académiques. Envoyez-moi un message pour échanger sur vos besoins.</p>
           <div class="mt-4">
-            <p class="mb-2"><i class="fa-solid fa-envelope me-2 text-warning"></i><a href="mailto:contact@monsite.com">contact@monsite.com</a></p>
-            <p class="mb-2"><i class="fa-solid fa-phone me-2 text-warning"></i>+33 6 12 34 56 78</p>
+            <p class="mb-2"><i class="fa-solid fa-envelope me-2 text-warning"></i><a href="mailto:rtmathieu013@gmail.com">rtmathieu013@gmail.com</a></p>
+            <p class="mb-2"><i class="fa-solid fa-envelope me-2 text-warning"></i><a href="tel:+261344183926">+261 34 41 839 26</a></p>
+            <!-- <p class="mb-2"><i class="fa-solid fa-phone me-2 text-warning"></i>+33 6 12 34 56 78</p> -->
           </div>
         </div>
         <div class="col-lg-5">
           <div class="contact-card text-center">
             <h3 class="h5 text-white mb-3">Réseaux</h3>
             <div class="social-links d-flex justify-content-center">
-              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="https://github.com/Toni-debug101" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/toni-mathieu-rasoanaivo-5b40643b6/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+              <!-- <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a> -->
+              <a href="https://wa.me" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
             </div>
           </div>
         </div>
@@ -146,7 +129,7 @@
 
   <footer>
     <div class="container">
-      <p class="mb-0">© 2026 Portfolio développeur / étudiant / data analyst</p>
+      <p class="mb-0">© 2026 Toni Mathieu RASOANAIVO</p>
     </div>
   </footer>
 
